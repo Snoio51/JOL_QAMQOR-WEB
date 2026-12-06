@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Qamqor Jol — Социальный помощник 50+ (Казахстан)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" id="skip-link" href="#main-content">Перейти к содержимому</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <div class="brand-box">
+        <div class="brand-badge" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 21s-7-4.5-7-10.5A4.5 4.5 0 0 1 12 6.8a4.5 4.5 0 0 1 7 3.7C19 16.5 12 21 12 21z" />
+            <path d="M9.5 11.5h5M12 9v5" />
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-name" id="brand-name">Qamqor Jol</h1>
+          <p class="brand-tagline" id="brand-tagline">Помощник по социальной поддержке для людей 50+ в Казахстане</p>
+        </div>
+      </div>
+
+      <div class="header-controls" role="group" aria-label="Настройки доступности и связь">
+        <div class="lang-switch" role="group" aria-label="Язык / Тіл">
+          <button type="button" class="btn lang-btn" id="btn-lang-ru" data-lang="ru" aria-pressed="true">РУС</button>
+          <button type="button" class="btn lang-btn" id="btn-lang-kz" data-lang="kz" aria-pressed="false">ҚАЗ</button>
+        </div>
+
+        <div class="lang-switch" role="group" aria-label="Размер текста">
+          <button type="button" class="btn" id="btn-font-dec" aria-label="Уменьшить размер текста">A−</button>
+          <span class="font-step-indicator" id="font-step-label" aria-live="polite">A</span>
+          <button type="button" class="btn" id="btn-font-inc" aria-label="Увеличить размер текста">A+</button>
+        </div>
+
+        <button type="button" class="btn" id="btn-contrast" aria-pressed="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 3a9 9 0 0 0 0 18V3z" fill="currentColor" />
+          </svg>
+          <span id="contrast-label">Высокая контрастность</span>
+        </button>
+
+        <a href="tel:1414" class="btn btn-cta" id="btn-call-1414">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span id="call-1414-label">Позвонить 1414</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="main-content" tabindex="-1">
+    <div class="notice-banner" role="note">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" style="flex:0 0 auto;margin-top:2px;">
+        <rect x="3" y="11" width="18" height="11" rx="2" />
+        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+      </svg>
+      <div>
+        <strong id="privacy-title">Безопасность данных:</strong>
+        <span id="privacy-text">Не пишите в поле ввода ИИН (12 цифр), номер телефона и домашний адрес. Сервис работает без отправки ваших данных.</span>
+      </div>
+    </div>
+
+    <section class="card topics-section" aria-labelledby="topics-heading">
+      <h2 class="section-title" id="topics-heading">1. Выберите тему помощи</h2>
+      <p class="section-sub" id="topics-sub">Нажмите на нужную карточку или напишите свой вопрос простыми словами ниже.</p>
+
+      <nav class="topics-grid" id="topics-grid" aria-label="Темы социальной помощи"></nav>
+
+      <div class="search-box">
+        <label for="free-input" id="free-input-label" style="font-weight:700;display:block;">
+          Или напишите свой вопрос (например: «пенсия стаж», «жильё очередь», «работа»):
+        </label>
+        <div class="search-row">
+          <input
+            type="text"
+            id="free-input"
+            class="text-input"
+            autocomplete="off"
+            placeholder="Введите короткий вопрос..."
+          />
+          <button type="button" class="btn btn-cta" id="btn-send-free">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+            <span id="send-btn-label">Отправить</span>
+          </button>
+        </div>
+        <div id="guard-alert" class="alert-box" role="alert" hidden></div>
+      </div>
+    </section>
+
+    <section class="card assistant-section" aria-labelledby="assistant-heading">
+      <h2 class="section-title" id="assistant-heading">2. Пошаговый помощник и маршрут</h2>
+      <p class="section-sub" id="assistant-sub">Отвечаем на один уточняющий вопрос за раз и формируем готовый план действий.</p>
+
+      <div id="chat-log" class="chat-log" aria-live="polite" aria-relevant="additions text"></div>
+
+      <div id="step-options" class="options-grid" role="group" aria-label="Варианты ответа"></div>
+
+      <div id="route-container"></div>
+
+      <div class="toolbar-actions" role="group" aria-label="Действия с диалогом и маршрутом">
+        <button type="button" class="btn" id="btn-back-step">
+          <span id="back-step-label">Назад на шаг</span>
+        </button>
+        <button type="button" class="btn" id="btn-restart">
+          <span id="restart-label">Начать заново</span>
+        </button>
+        <button type="button" class="btn btn-primary" id="btn-speak">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+          </svg>
+          <span id="speak-label">Прочитать вслух</span>
+        </button>
+        <button type="button" class="btn" id="btn-stop-speak" disabled>
+          <span id="stop-speak-label">Стоп</span>
+        </button>
+        <button type="button" class="btn btn-success" id="btn-copy-route" disabled>
+          <span id="copy-route-label">Скопировать маршрут</span>
+        </button>
+        <button type="button" class="btn" id="btn-print-route" disabled>
+          <span id="print-route-label">Распечатать маршрут</span>
+        </button>
+        <button type="button" class="btn" id="btn-download-txt" disabled>
+          <span id="download-txt-label">Скачать как .txt</span>
+        </button>
+      </div>
+
+      <div id="speech-status" class="speech-status" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="card faq-section" aria-labelledby="faq-heading">
+      <h2 class="section-title" id="faq-heading">3. Что делать, если...</h2>
+      <p class="section-sub" id="faq-sub">Короткие подсказки на случай частых затруднений.</p>
+      <div class="faq-list" id="faq-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p id="footer-disclaimer" style="margin:0 0 8px;font-weight:700;">
+        Справочный помощник не является государственным органом и не собирает личные данные.
+      </p>
+      <p id="footer-official-note" style="margin:0 0 12px;color:var(--ink-muted);">
+        Актуальные условия уточните на egov.kz или по телефону 1414.
+      </p>
+      <div class="footer-contacts">
+        <a href="tel:1414" class="btn btn-cta" id="footer-call-1414">1414 — Единый контакт-центр</a>
+        <a href="https://egov.kz" target="_blank" rel="noopener noreferrer" class="btn" id="footer-egov">egov.kz</a>
+        <span class="btn" id="footer-tson" style="cursor:default;">ЦОН / «Правительство для граждан»</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
